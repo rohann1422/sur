@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise For You 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<main class="app">
+  <section class="screen active" id="welcome">
+    <div class="topline"><span>✦ A tiny corner of the internet ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="welcome-card">
+      <p class="eyebrow">MADE WITH A WHOLE LOT OF LOVE</p>
+      <h1>Hey, <em>you.</em></h1>
+      <p class="intro">Someone has made a little world<br>just to make you smile.</p>
+      <div class="teddy-stage">
+        <div class="sparkle s1">✦</div><div class="sparkle s2">♡</div>
+        <div class="teddy teddy-left"><div class="ear e1"></div><div class="ear e2"></div><div class="head"><i class="eye eye1"></i><i class="eye eye2"></i><i class="muzzle"></i><i class="nose"></i><i class="blush b1"></i><i class="blush b2"></i></div><div class="body"><span class="heart-patch">♥</span></div><div class="arm"></div></div>
+        <div class="teddy teddy-right"><div class="ear e1"></div><div class="ear e2"></div><div class="head"><i class="eye eye1"></i><i class="eye eye2"></i><i class="muzzle"></i><i class="nose"></i><i class="blush b1"></i><i class="blush b2"></i><span class="bow">✿</span></div><div class="body"><span class="heart-patch">♥</span></div><div class="arm"></div></div>
+        <div class="ground-heart">♡</div>
+      </div>
+      <p class="small-note">Psst... there's a secret waiting for you.</p>
+      <button class="primary" data-go="lock">Open your surprise <span>♡</span></button>
+    </div>
+    <footer>little things, big feelings <span>♥</span></footer>
+  </section>
+
+  <section class="screen" id="lock">
+    <div class="topline"><span>✦ YOUR LITTLE SURPRISE ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="lock-card">
+      <div class="mini-bouquet">🌷</div>
+      <p class="eyebrow">A SECRET JUST FOR YOU</p>
+      <h2>Enter the little<br><em>love code</em></h2>
+      <p class="muted">A tiny key to a big bundle of love.</p>
+      <div class="code-dots" id="dots"><i></i><i></i><i></i></div>
+      <div class="keypad" id="keypad">
+        <button data-num="1">1</button><button data-num="2">2</button><button data-num="3">3</button>
+        <button data-num="4">4</button><button data-num="5">5</button><button data-num="6">6</button>
+        <button data-num="7">7</button><button data-num="8">8</button><button data-num="9">9</button>
+        <button class="clear" data-action="clear">Clear</button><button data-num="0">0</button><button class="delete" data-action="delete">⌫</button>
+      </div>
+      <p class="hint" id="hint">Hint: three little numbers 💗</p>
+      <button class="text-button" data-go="welcome">← Back</button>
+    </div>
+    <footer>only you know the way in <span>♥</span></footer>
+  </section>
+
+  <section class="screen" id="unlocked">
+    <div class="topline"><span>✦ YOU DID IT ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="unlocked-card">
+      <div class="confetti">✦　♡　✧　♥　✧</div>
+      <p class="eyebrow">THE DOOR TO MY HEART IS OPEN</p>
+      <h2>You <em>unlocked it!</em></h2>
+      <p class="muted">Your surprises are waiting for you.</p>
+      <div class="gift-row">
+        <button class="gift" data-go="tulips"><span class="gift-emoji">🎁</span><b>A little bloom</b><small>For my favourite</small></button>
+        <button class="gift" data-go="music"><span class="gift-emoji">🎀</span><b>Our little song</b><small>Press play on love</small></button>
+        <button class="gift" data-go="letter"><span class="gift-emoji">💝</span><b>From my heart</b><small>A letter for you</small></button>
+      </div>
+      <p class="small-note">Choose a gift to open it. You can visit them all!</p>
+    </div>
+    <footer>wrapped with love, just for you <span>♥</span></footer>
+  </section>
+
+  <section class="screen" id="tulips">
+    <div class="topline"><span>✦ GIFT ONE ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="content-card floral">
+      <p class="eyebrow">A BOUQUET FOR YOU</p><h2>Your favourite <em>tulips</em></h2>
+      <p class="muted">If I could, I'd bring you a fresh bunch every day.</p>
+      <div class="bouquet-art"><div class="tulip t1">🌷</div><div class="tulip t2">🌷</div><div class="tulip t3">🌷</div><div class="tulip t4">🌷</div><div class="tulip t5">🌷</div><div class="wrap-paper">♡</div></div>
+      <div class="bubble-notes"><span>You make life bloom</span><span>My favourite hello</span><span>Always choose you</span><span>Sending warm hugs</span></div>
+      <button class="primary" data-go="unlocked">Back to gifts <span>♡</span></button>
+    </div><footer>one flower for every reason I adore you <span>♥</span></footer>
+  </section>
+
+  <section class="screen" id="music">
+    <div class="topline"><span>✦ GIFT TWO ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="content-card music-card">
+      <p class="eyebrow">A LITTLE SOUNDTRACK</p>
+      <h2>A playlist made <em>for you</em></h2>
+      <p class="muted">Some feelings are easier to say with music.</p>
+
+      <div class="record-scene">
+        <div class="sleeve">
+          <div class="sleeve-label">LOVE<br><small>side A · forever</small></div>
+          <div class="sleeve-flower">♡</div>
+        </div>
+        <div class="vinyl"><div class="grooves"></div><div class="record-label"><span>♥</span></div></div>
+        <div class="music-notes">♫　♪　♫</div>
+      </div>
+
+      <div class="track">
+        <div><b>Our little universe</b><small>A song for every heartbeat</small></div>
+        <span>♡</span>
+      </div>
+
+      <div class="song-player">
+        <p>♫ Playing just for you ♫</p>
+        <audio controls loop preload="metadata">
+          <source src="song.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+        <small>Press play to start our song 💗</small>
+      </div>
+
+      <button class="primary" data-go="unlocked">Back to gifts <span>♡</span></button>
+    </div>
+    <footer>you are my favourite melody <span>♥</span></footer>
+  </section>
+
+  <section class="screen" id="letter">
+    <div class="topline"><span>✦ GIFT THREE ✦</span><span class="tiny-heart">♥</span></div>
+    <div class="letter-card">
+      <p class="eyebrow">A FEW WORDS, JUST FOR YOU</p>
+      <h2>Letter from <em>my heart</em></h2>
+      <div class="paper">
+        <div class="letter-flower">🌸</div>
+        <p class="salute">My favourite person,</p>
+        <p>Some people make ordinary days feel magical. You do that without even trying. I hope you never forget how special you are, how much warmth you bring, and how easily you make me smile.</p>
+        <p>If I could wrap up a feeling and give it to you, it would be the comfort of knowing that someone is always cheering for you, believing in you, and wishing you the happiest things.</p>
+        <p>So here's a little reminder: you are loved, you are precious, and you deserve all the beautiful things this world has to offer.</p>
+        <p class="signoff">With all my love, <br><span>your person ♥</span></p>
+      </div>
+      <button class="primary" data-go="unlocked">Back to gifts <span>♡</span></button>
+    </div>
+    <footer>every word is wrapped in love <span>♥</span></footer>
+  </section>
+</main>
+<div class="toast" id="toast">Not quite! Try again, sweetheart 💗</div>
+<script src="script.js"></script>
+</body>
+</html>
